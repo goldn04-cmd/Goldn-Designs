@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Goldn Threads</title>
+  <style>
+    /* ======== BASIC STYLES ======== */
+    body { 
+      font-family: 'Poppins', sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      background: linear-gradient(135deg, #f39c12, #f1c40f);
+      color: white;
+      padding: 40px 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin: 0;
+      animation: fadeIn 1s ease-out;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 8px;
+      animation: fadeIn 1.3s ease-out;
+    }
+
+    /* ======== PRODUCT SECTION ======== */
+    #products {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      padding: 40px 10px;
+    }
+
+    .product {
+      background: white;
+      border-radius: 12px;
+      padding: 15px;
+      width: 45%;
+      max-width: 250px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeUp 1s ease;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .product p {
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .desc {
+      color: #666;
+      font-size: 0.9em;
+      margin-bottom: 15px;
+    }
+
+    /* SINGLE ORDER BUTTON */
+    .btn {
+      background: #f39c12;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s ease;
+      font-size: 1.1em;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background: #ffa502;
+    }
+
+    /* FOOTER & OTHER SECTIONS */
+    section {
+      padding: 40px 20px;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    #testimonials {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 600px;
+    }
+
+    #testimonials p { 
+      font-style: italic; 
+      margin: 10px 0; 
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+
+    footer a { 
+      color: #f39c12; 
+      text-decoration: none; 
+    }
+
+    /* ======== ANIMATIONS ======== */
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(-10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      .product { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Goldn Threads</h1>
+    <p>Fresh Fits. Street Vibes. Goldn Style. ✨</p>
+  </header>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="product">
+      <a href="shirt1.jpg" target="_blank">
+        <img src="shirt1.jpg" alt="Goldn Drip Tee">
+      </a>
+      <p>Goldn Drip Tee - Blue - $20</p>
+      <p class="desc">Soft cotton comfort with that clean street look.</p>
+    </div>
+
+    <div class="product">
+      <a href="shirt2.jpg" target="_blank">
+        <img src="shirt2.jpg" alt="Goldn Breeze Tee">
+      </a>
+      <p>Goldn Breeze Tee - Red - $25</p>
+      <p class="desc">Lightweight, bold, and built for the culture.</p>
+    </div>
+
+    <div class="product">
+      <a href="hoodie1.jpg" target="_blank">
+        <img src="hoodie1.jpg" alt="Midnight Goldn Hoodie">
+      </a>
+      <p>Midnight Goldn Hoodie - Black - $35</p>
+      <p class="desc">For those late-night chill sessions in style.</p>
+    </div>
+
+    <div class="product">
+      <a href="shirt3.jpg" target="_blank">
+        <img src="shirt3.jpg" alt="Street Flex Tee">
+      </a>
+      <p>Street Flex Tee - Green - $22</p>
+      <p class="desc">Urban style meets comfort.</p>
+    </div>
+
+    <div class="product">
+      <a href="hat1.jpg" target="_blank">
+        <img src="hat1.jpg" alt="Goldn Cap">
+      </a>
+      <p>Goldn Cap - Yellow - $15</p>
+      <p class="desc">Top off your drip with a touch of gold.</p>
+    </div>
+
+    <div class="product">
+      <a href="bag1.jpg" target="_blank">
+        <img src="bag1.jpg" alt="Goldn Backpack">
+      </a>
+      <p>Goldn Backpack - Gray - $40</p>
+      <p class="desc">Carry your world with bold confidence.</p>
+    </div>
+
+    <div class="product">
+      <a href="bag2.jpg" target="_blank">
+        <img src="bag2.jpg" alt="Everyday Tote">
+      </a>
+      <p>Everyday Tote - Brown - $35</p>
+      <p class="desc">Durable, clean, and perfect for daily missions.</p>
+    </div>
+
+    <div class="product">
+      <a href="shoe1.jpg" target="_blank">
+        <img src="shoe1.jpg" alt="Goldn Kicks">
+      </a>
+      <p>Goldn Kicks - White - $50</p>
+      <p class="desc">Where comfort meets pure flex. Step up right.</p>
+    </div>
+
+    <!-- SINGLE ORDER BUTTON -->
+    <div style="text-align:center; margin-top:30px;">
+      <a href="order.html" class="btn">Order Now</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Goldn Threads started in 2025 to bring style and comfort to everyone. Our mission is to help people flex confidently with fresh, high-quality clothes. Made for those who want to stand out, every product is designed with care and style in mind. ✨</p>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <p>“Best shirt I ever bought! – Goldn”</p>
+    <p>“Fire quality, quick delivery – Jaydn”</p>
+    <p>“Stylish and comfortable, I get compliments every day! – Favour”</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact / Order</h2>
+    <p>Email: <a href="mailto:goldnthreads@gmail.com">goldnthreads@gmail.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/+2348121019632">+2348121019632</a></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Goldn Threads. All rights reserved.</p>
+    <p>Follow us: <a href="#">Instagram</a> | <a href="#">TikTok</a></p>
+  </footer>
+
+</body>
+</html>
